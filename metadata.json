@@ -1,0 +1,6 @@
+{
+  "name": "AskFirst",
+  "description": "Mini AI chat app with multiple threads and universal memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
